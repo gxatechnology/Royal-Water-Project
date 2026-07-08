@@ -1,0 +1,116 @@
+[
+  {
+    "lead_id": "L1007",
+    "full_name": "Tauqeer Ashraf",
+    "company_name": "DJDJD",
+    "mobile": "99999999",
+    "email": "tauqeerashraf183@gmail.com",
+    "location": {
+      "city": "KDKD",
+      "state": "JDJDJD"
+    },
+    "product_interest": "FRP Storage Tanks",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/industries",
+    "industry": "ETP & STP Wastewater",
+    "status": "New",
+    "notes": "",
+    "createdAt": "2026-07-08T08:51:16.533Z",
+    "updatedAt": "2026-07-08T08:51:16.533Z"
+  },
+  {
+    "lead_id": "L1001",
+    "full_name": "Rajesh Kumar",
+    "company_name": "Adani Logistics Ltd",
+    "mobile": "+91 9876543210",
+    "email": "rajesh.k@adani.com",
+    "location": {
+      "city": "Mundra",
+      "state": "Gujarat"
+    },
+    "product_interest": "Glass Fused Steel (GFS) Tanks",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/products/glass-fused-steel-tanks",
+    "industry": "ETP & STP Wastewater",
+    "status": "Converted",
+    "notes": "Highly interested in Wastewater clarifiers. Sizing confirmed for 1200 KL system.",
+    "createdAt": "2026-07-03T08:51:16.527Z",
+    "updatedAt": "2026-07-07T08:51:16.527Z"
+  },
+  {
+    "lead_id": "L1002",
+    "full_name": "Amit Shah",
+    "company_name": "Reliance Refinery",
+    "mobile": "+91 9911882233",
+    "email": "amit.shah@ril.com",
+    "location": {
+      "city": "Jamnagar",
+      "state": "Gujarat"
+    },
+    "product_interest": "Fusion Bonded Epoxy (FBE) Tanks",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/products/fusion-bonded-epoxy-tanks",
+    "industry": "Chemical & Processing",
+    "status": "Contacted",
+    "notes": "Requested quotation for double-wall FBE tanks. Sent structural calculations.",
+    "createdAt": "2026-07-04T08:51:16.527Z",
+    "updatedAt": "2026-07-05T08:51:16.527Z"
+  },
+  {
+    "lead_id": "L1003",
+    "full_name": "Sanjay Dutta",
+    "company_name": "Delhi Water Board",
+    "mobile": "+91 8800551122",
+    "email": "sanjay.dutta@delhi.gov.in",
+    "location": {
+      "city": "Dwarka",
+      "state": "Delhi"
+    },
+    "product_interest": "Zincalume Corrugated Tanks",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/resources",
+    "industry": "Municipal & Government",
+    "status": "New",
+    "notes": "Downloaded Zincalume brochure from downloads list.",
+    "createdAt": "2026-07-06T08:51:16.527Z",
+    "updatedAt": "2026-07-06T08:51:16.527Z"
+  },
+  {
+    "lead_id": "L1004",
+    "full_name": "Dr. Vikram Sarabhai",
+    "company_name": "Gujarat Seed Farms",
+    "mobile": "+91 7766554433",
+    "email": "vikram@seedfarms.in",
+    "location": {
+      "city": "Anand",
+      "state": "Gujarat"
+    },
+    "product_interest": "Grain Silos & Systems",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/products/grain-storage-tanks",
+    "industry": "Agricultural & Farms",
+    "status": "Qualified",
+    "notes": "Looking for 5000 MT agro silos complex aeration specification.",
+    "createdAt": "2026-07-07T08:51:16.527Z",
+    "updatedAt": "2026-07-07T20:51:16.527Z"
+  },
+  {
+    "lead_id": "L1005",
+    "full_name": "Preeti Sharma",
+    "company_name": "DLF CyberCity Utilities",
+    "mobile": "+91 9999000011",
+    "email": "preeti@dlf.in",
+    "location": {
+      "city": "Gurugram",
+      "state": "Haryana"
+    },
+    "product_interest": "FRP Storage Tanks",
+    "brochure_id": "royal-water-project-brochure.pdf",
+    "source_url": "/products/frp-tanks",
+    "industry": "Fire Water Protection",
+    "status": "New",
+    "notes": "Inquired about basement firefighting reserves.",
+    "createdAt": "2026-07-08T08:51:16.527Z",
+    "updatedAt": "2026-07-08T08:51:16.527Z"
+  }
+]

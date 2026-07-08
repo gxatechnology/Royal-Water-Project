@@ -1,0 +1,186 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --theme-bg: #FAFBFD;
+    --theme-bg-alt: #F5F7FA;
+    --theme-card-bg: #FFFFFF;
+    --theme-text: #0F172A;
+    --theme-text-muted: #475569;
+    --theme-border: #E2E8F0;
+  }
+
+  .dark {
+    --theme-bg: #0B1220;
+    --theme-bg-alt: #101827;
+    --theme-card-bg: #172033;
+    --theme-text: #FFFFFF;
+    --theme-text-muted: #94A3B8;
+    --theme-border: rgba(255, 255, 255, 0.05);
+  }
+
+  html {
+    scroll-behavior: initial; /* Lenis handles smooth scrolling */
+  }
+  
+  body {
+    @apply text-themeText font-body antialiased;
+    background-color: var(--theme-bg);
+  }
+
+  ::selection {
+    background-color: #1565C0;
+    color: #FFFFFF;
+  }
+
+  /* Smooth transition for theme colors */
+  *, *::before, *::after {
+    transition: background-color 250ms ease, border-color 250ms ease, color 250ms ease, box-shadow 250ms ease;
+  }
+}
+
+@layer components {
+  /* Premium Dark Glassmorphic Surfaces */
+  .glass-card {
+    @apply bg-surface/45 backdrop-blur-lg border border-border shadow-premium;
+  }
+  
+  .glass-nav {
+    @apply bg-background/65 backdrop-blur-md border-b border-border/40;
+  }
+
+  .shadow-premium {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45), 0 0 50px rgba(21, 101, 192, 0.02);
+  }
+  
+  /* Buttons */
+  .btn-hover-effect {
+    @apply relative overflow-hidden transition-all duration-300 transform hover:-translate-y-[2px] active:translate-y-0 active:scale-[0.98] focus:outline-none focus:ring-2 focus:ring-primary/40;
+  }
+
+  /* Marquee scrolling */
+  .marquee-track {
+    @apply flex gap-12 w-max animate-marquee;
+  }
+
+  .marquee-track:hover {
+    animation-play-state: paused;
+  }
+
+  /* Water Ripple Loader */
+  .water-ripple {
+    @apply relative w-24 h-24 rounded-full border border-primary/30 flex items-center justify-center;
+  }
+
+  .water-ripple::before, .water-ripple::after {
+    content: '';
+    @apply absolute inset-0 rounded-full border-2 border-primary/50 animate-ping;
+    animation-duration: 2s;
+  }
+
+  .water-ripple::after {
+    animation-delay: 1s;
+  }
+}
+
+@layer utilities {
+  /* 3D Perspective & Layering Helpers */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .translate-z-10 {
+    transform: translateZ(10px);
+  }
+  .translate-z-20 {
+    transform: translateZ(20px);
+  }
+  .translate-z-30 {
+    transform: translateZ(30px);
+  }
+}
+
+/* Animations */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation-play-state: paused !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05070C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1565C0;
+}
+
+/* Lenis Scroll Smoothness CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overflow: clip;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* GPU Accelerated Luxury Ken Burns and Lightray Animations */
+@keyframes kenburns {
+  0% { transform: scale(1.04); }
+  50% { transform: scale(1.12); }
+  100% { transform: scale(1.04); }
+}
+.animate-kenburns {
+  animation: kenburns 32s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes lightray {
+  0%, 100% { opacity: 0.10; transform: scale(1) rotate(0deg); }
+  50% { opacity: 0.26; transform: scale(1.05) rotate(1deg); }
+}
+.animate-lightray {
+  animation: lightray 12s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+

@@ -1,0 +1,200 @@
+[
+  {
+    "id": "frp-tanks",
+    "title": "FRP Storage Tanks",
+    "tag": "Composite Polymers",
+    "desc": "Molded custom composite sectional tanks resistant to atmospheric chemicals, pressure loads, and rooftop site conditions.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "30+ Years",
+    "ph_range": "pH 3 - pH 11",
+    "compliance": "BS 4994, ASME RTP-1",
+    "cost_index": "Medium",
+    "images": [
+      "/images/products/frp-water-tank.webp"
+    ]
+  },
+  {
+    "id": "galvanized-steel-tanks",
+    "title": "Galvanized Steel Bolted Tanks",
+    "tag": "ZnAl Alloy Bolted",
+    "desc": "Galvanized steel bolted modular storage reservoirs in heavy industrial plants. Features detailed corrosion barrier bolts.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "35+ Years",
+    "ph_range": "pH 5 - pH 10",
+    "compliance": "AWWA D103, ISO 9001",
+    "cost_index": "Low",
+    "images": [
+      "/images/products/authentic-galvanized-1.png",
+      "/images/products/authentic-galvanized-2.png",
+      "/images/products/authentic-galvanized-array.png"
+    ]
+  },
+  {
+    "id": "glass-fused-steel-tanks",
+    "title": "Glass Fused Steel (GFS) Tanks",
+    "tag": "Enamel Fused 850°C",
+    "desc": "Silica glass chemically fused to structural steel panels at high temperatures. Certified for water infrastructure.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "50+ Years",
+    "ph_range": "pH 2 - pH 14",
+    "compliance": "AWWA D103-09, FM Global",
+    "cost_index": "High",
+    "images": [
+      "/images/products/glass-fused-steel-tank.webp"
+    ]
+  },
+  {
+    "id": "fusion-bonded-epoxy-tanks",
+    "title": "Fusion Bonded Epoxy (FBE) Tanks",
+    "tag": "Thermoset Powder",
+    "desc": "Electrostatically applied epoxy coatings forming thick chemical barriers against severe wear, scratches and impacts.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "35+ Years",
+    "ph_range": "pH 4 - pH 10",
+    "compliance": "AWWA D103, NSF-61",
+    "cost_index": "Medium-High",
+    "images": [
+      "/images/products/fusion-bonded-epoxy.webp"
+    ]
+  },
+  {
+    "id": "grain-storage-tanks",
+    "title": "Grain Silos & Systems",
+    "tag": "Agro Industrial",
+    "desc": "High-tensile steel bolted storage structures complete with agricultural conveying machinery, sweep augers, and aeration.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "30+ Years",
+    "ph_range": "N/A (Dry Bulk)",
+    "compliance": "S350GD, DIN 18914",
+    "cost_index": "Medium",
+    "images": [
+      "/images/products/authentic-grain-silo-1.png"
+    ]
+  },
+  {
+    "id": "underground-storage-tanks",
+    "title": "Underground Storage Tanks",
+    "tag": "Engineered Systems",
+    "desc": "Specialized double-wall underground fuel, chemical, and municipal water containment tanks built to custom safety specifications.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "30+ Years",
+    "ph_range": "pH 4 - pH 9",
+    "compliance": "UL 58, UL 1746",
+    "cost_index": "High",
+    "images": [
+      "/images/products/underground-storage.webp"
+    ]
+  },
+  {
+    "id": "fire-water-tanks",
+    "title": "Fire Water Storage Tanks",
+    "tag": "Fire Protection",
+    "desc": "Red-coated heavy duty fire protection water reservoirs coupled directly with high-pressure factory hydrant piping systems.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "40+ Years",
+    "ph_range": "pH 6 - pH 8",
+    "compliance": "NFPA-22, FM Global",
+    "cost_index": "Low-Medium",
+    "images": [
+      "/images/products/fire-water-tank.webp"
+    ]
+  },
+  {
+    "id": "elevated-water-tanks",
+    "title": "Elevated Water Tanks",
+    "tag": "Municipal Supply",
+    "desc": "Elevated steel municipal water towers engineered to sustain strong wind currents and deliver gravity-fed pressure lines.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "50+ Years",
+    "ph_range": "pH 6 - pH 9",
+    "compliance": "AWWA D100, MS-Standards",
+    "cost_index": "High",
+    "images": [
+      "/images/products/authentic-elevated-1.png"
+    ]
+  },
+  {
+    "id": "industrial-process-tanks",
+    "title": "Industrial Process Tanks",
+    "tag": "Stainless Steel",
+    "desc": "Highly hygienic stainless steel liquid mixing and process storage tanks installed inside manufacturing facilities.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "40+ Years",
+    "ph_range": "pH 1 - pH 14",
+    "compliance": "ASME Sec VIII, API 650",
+    "cost_index": "High",
+    "images": [
+      "/images/products/industrial-process-tank.webp"
+    ]
+  },
+  {
+    "id": "chemical-storage-tanks",
+    "title": "Chemical Storage Tanks",
+    "tag": "Acid & Alkali Proof",
+    "desc": "Extreme acid and alkaline resistant storage units specifically designed for hazardous chemicals and toxic materials containment.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "25+ Years",
+    "ph_range": "pH 0 - pH 14",
+    "compliance": "ASTM D3299, NSF-61",
+    "cost_index": "Medium",
+    "images": [
+      "/images/products/chemical-storage.webp"
+    ]
+  },
+  {
+    "id": "rainwater-harvesting-tanks",
+    "title": "Rainwater Harvesting Tanks",
+    "tag": "Sustainability",
+    "desc": "Large modular rainwater harvesting systems integrated into commercial campuses for sustainable landscape irrigation.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "30+ Years",
+    "ph_range": "pH 5 - pH 8",
+    "compliance": "BS 8515, EN 16941",
+    "cost_index": "Low",
+    "images": [
+      "/images/products/rainwater-harvesting.webp"
+    ]
+  },
+  {
+    "id": "wastewater-tanks",
+    "title": "Wastewater Storage Tanks",
+    "tag": "Environmental",
+    "desc": "Heavy capacity water collection and clarifier treatment tanks installed inside municipal wastewater purification projects.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "45+ Years",
+    "ph_range": "pH 3 - pH 12",
+    "compliance": "AWWA D103, BS EN 12255",
+    "cost_index": "High",
+    "images": [
+      "/images/products/wastewater-tank.webp"
+    ]
+  },
+  {
+    "id": "drinking-water-tanks",
+    "title": "Drinking Water Tanks",
+    "tag": "Potable Supply",
+    "desc": "Potable water storage tanks conforming to NSF-61 health standards for municipal clean water distribution networks.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "50+ Years",
+    "ph_range": "pH 6 - pH 8.5",
+    "compliance": "NSF/ANSI 61, AWWA D103",
+    "cost_index": "Medium",
+    "images": [
+      "/images/products/drinking-water-tank.webp"
+    ]
+  },
+  {
+    "id": "custom-industrial-tanks",
+    "title": "Customized Industrial Tanks",
+    "tag": "Heavy Fabrication",
+    "desc": "Custom-designed industrial bolted panel reservoirs engineered to address specific layout limitations, pressures, and seismic activity.",
+    "brochure": "royal-water-project-brochure.pdf",
+    "lifespan": "40+ Years",
+    "ph_range": "pH 1 - pH 14",
+    "compliance": "API 620, API 650",
+    "cost_index": "High",
+    "images": [
+      "/images/products/custom-industrial-tank.webp"
+    ]
+  }
+]
